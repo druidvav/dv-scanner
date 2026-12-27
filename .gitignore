@@ -1,0 +1,16 @@
+.DS_Store
+build/
+dist/
+DerivedData/
+*.xcarchive
+*.dmg
+*.zip
+*.xcuserdata/
+xcuserdata/
+*.xcuserstate
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+.swiftpm/
