@@ -17,13 +17,13 @@ DMG_PATH="$DIST_DIR/dvScanner-${VERSION}-macOS.dmg"
 rm -rf "$DIST_DIR"
 mkdir -p "$DIST_DIR"
 
-echo "==> Building Release archive (universal arm64 + x86_64)..."
+echo "==> Building Release archive (arm64)..."
 xcodebuild \
   -project "$ROOT_DIR/dvScanner.xcodeproj" \
   -scheme dvScanner \
   -configuration Release \
   -archivePath "$ARCHIVE_PATH" \
-  ARCHS="arm64 x86_64" \
+  ARCHS="arm64" \
   ONLY_ACTIVE_ARCH=NO \
   DEVELOPMENT_TEAM="$TEAM_ID" \
   CODE_SIGN_STYLE=Manual \

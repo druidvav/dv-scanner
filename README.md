@@ -12,7 +12,7 @@ Native macOS disk space analyzer written in Swift & SwiftUI with zero third-part
 
 ## Requirements
 
-- macOS 14.0 (Sonoma) or later (Universal: Apple Silicon & Intel)
+- macOS 14.0 (Sonoma) or later (Apple Silicon)
 - **Full Disk Access** (System Settings → Privacy & Security → Full Disk Access) recommended for scanning protected directories such as `~/Library/Mail`, `~/Library/Safari`, and system folders.
 
 ## Installation
